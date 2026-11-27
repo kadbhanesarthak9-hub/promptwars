@@ -1,0 +1,321 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* RGB channels for Tailwind opacity modifiers (Dark Mode — Default Obsidian) */
+  --ch-bg-main: 6 9 12;
+  --ch-bg-secondary: 11 18 24;
+  --ch-panel-bg: 16 27 35;
+  --ch-panel-elevated: 20 34 45;
+  --ch-border: 29 48 59;
+  --ch-cyan: 85 214 232;
+  --ch-blue: 72 128 151;
+  --ch-text: 230 240 244;
+  --ch-muted: 130 149 160;
+  --ch-warning: 232 182 90;
+  --ch-critical: 241 107 118;
+  --ch-safe: 76 212 169;
+  --ch-on-accent: 6 9 12;
+
+  --bg-main: #06090c;
+  --bg-secondary: #0b1218;
+  --panel-bg: #101b23;
+  --panel-glass: rgba(16, 27, 35, 0.72);
+  --panel-glass-strong: rgba(11, 18, 24, 0.86);
+  --panel-glass-subtle: rgba(11, 18, 24, 0.56);
+  --border-color: #1d303b;
+  --border-hover: rgba(85, 214, 232, 0.44);
+  --cyan-primary: #55d6e8;
+  --blue-secondary: #488097;
+  --ink-primary: #e6f0f4;
+  --ink-secondary: #b4c6d0;
+  --ink-muted: #8295a0;
+  --status-warning: #e8b65a;
+  --status-critical: #f16b76;
+  --status-safe: #4cd4a9;
+  --glass-shadow: 0 22px 56px -22px rgba(0, 0, 0, 0.86), inset 0 1px 0 rgba(85, 214, 232, 0.12);
+  --glass-shadow-sm: 0 12px 32px -14px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(85, 214, 232, 0.1);
+  --pill-shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.85), 0 0 24px -12px rgba(85, 214, 232, 0.22), inset 0 1px 0 rgba(230, 240, 244, 0.08);
+  --cyan-glow: 0 0 26px -8px rgba(85, 214, 232, 0.45);
+  --backdrop-glow-a: rgba(85, 214, 232, 0.11);
+  --backdrop-glow-b: rgba(72, 128, 151, 0.14);
+  --backdrop-glow-c: rgba(29, 48, 59, 0.35);
+  --grid-line: rgba(85, 214, 232, 0.045);
+  --specular-start: rgba(85, 214, 232, 0.08);
+  --specular-mid: rgba(85, 214, 232, 0.015);
+  --hud-line: rgba(85, 214, 232, 0.45);
+  --select-bg: #0b1218;
+  --select-text: #e6f0f4;
+  --scroll-track: rgba(11, 18, 24, 0.6);
+  --scroll-thumb: rgba(72, 128, 151, 0.45);
+  --scroll-thumb-hover: rgba(85, 214, 232, 0.65);
+
+  --risk-low-bg: rgba(76, 212, 169, 0.14);
+  --risk-low-text: #4cd4a9;
+  --risk-low-border: rgba(76, 212, 169, 0.34);
+  --risk-med-bg: rgba(232, 182, 90, 0.15);
+  --risk-med-text: #e8b65a;
+  --risk-med-border: rgba(232, 182, 90, 0.36);
+  --risk-high-bg: rgba(241, 107, 118, 0.15);
+  --risk-high-text: #f16b76;
+  --risk-high-border: rgba(241, 107, 118, 0.38);
+}
+
+[data-theme='ice'] {
+  --ch-bg-main: 8 16 24;
+  --ch-bg-secondary: 13 26 38;
+  --ch-panel-bg: 18 35 50;
+  --ch-panel-elevated: 23 44 63;
+  --ch-border: 37 65 82;
+
+  --bg-main: #081018;
+  --bg-secondary: #0d1a26;
+  --panel-bg: #122332;
+  --panel-glass: rgba(18, 35, 50, 0.72);
+  --panel-glass-strong: rgba(13, 26, 38, 0.86);
+  --panel-glass-subtle: rgba(13, 26, 38, 0.56);
+  --border-color: #254152;
+  --border-hover: rgba(85, 214, 232, 0.54);
+}
+
+[data-theme='light'] {
+  --ch-bg-main: 244 247 251;
+  --ch-bg-secondary: 234 240 246;
+  --ch-panel-bg: 255 255 255;
+  --ch-panel-elevated: 241 245 249;
+  --ch-border: 213 224 235;
+  --ch-cyan: 2 132 199;
+  --ch-blue: 8 145 178;
+  --ch-text: 15 23 42;
+  --ch-muted: 71 85 105;
+  --ch-warning: 217 119 6;
+  --ch-critical: 220 38 38;
+  --ch-safe: 5 150 105;
+  --ch-on-accent: 255 255 255;
+
+  --bg-main: #f4f7fb;
+  --bg-secondary: #eaf0f6;
+  --panel-bg: #ffffff;
+  --panel-glass: rgba(255, 255, 255, 0.88);
+  --panel-glass-strong: rgba(255, 255, 255, 0.96);
+  --panel-glass-subtle: rgba(248, 250, 252, 0.9);
+  --border-color: #d5e0eb;
+  --border-hover: rgba(2, 132, 199, 0.44);
+  --cyan-primary: #0284c7;
+  --blue-secondary: #0891b2;
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #52657a;
+  --status-warning: #d97706;
+  --status-critical: #dc2626;
+  --status-safe: #059669;
+  --glass-shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.14), 0 4px 12px -6px rgba(15, 23, 42, 0.06);
+  --glass-shadow-sm: 0 8px 22px -12px rgba(15, 23, 42, 0.12);
+  --pill-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.14), 0 0 18px -10px rgba(2, 132, 199, 0.18);
+  --cyan-glow: 0 8px 20px -8px rgba(2, 132, 199, 0.32);
+  --backdrop-glow-a: rgba(14, 165, 233, 0.09);
+  --backdrop-glow-b: rgba(8, 145, 178, 0.08);
+  --backdrop-glow-c: rgba(203, 213, 225, 0.45);
+  --grid-line: rgba(2, 132, 199, 0.055);
+  --specular-start: rgba(255, 255, 255, 0.85);
+  --specular-mid: rgba(226, 232, 240, 0.18);
+  --hud-line: rgba(2, 132, 199, 0.36);
+  --select-bg: #ffffff;
+  --select-text: #0f172a;
+  --scroll-track: rgba(226, 232, 240, 0.7);
+  --scroll-thumb: rgba(100, 116, 139, 0.42);
+  --scroll-thumb-hover: rgba(2, 132, 199, 0.65);
+
+  --risk-low-bg: rgba(5, 150, 105, 0.11);
+  --risk-low-text: #047857;
+  --risk-low-border: rgba(5, 150, 105, 0.32);
+  --risk-med-bg: rgba(217, 119, 6, 0.12);
+  --risk-med-text: #b45309;
+  --risk-med-border: rgba(217, 119, 6, 0.34);
+  --risk-high-bg: rgba(220, 38, 38, 0.11);
+  --risk-high-text: #b91c1c;
+  --risk-high-border: rgba(220, 38, 38, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  color: var(--ink-primary);
+  background-color: var(--bg-main);
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Spatial Satellite Intelligence Backdrop */
+.spatial-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--bg-main);
+  background-image:
+    radial-gradient(ellipse 64% 48% at 62% 24%, var(--backdrop-glow-a) 0%, rgba(72, 128, 151, 0.04) 45%, transparent 74%),
+    radial-gradient(ellipse 52% 46% at 16% 14%, var(--backdrop-glow-b) 0%, transparent 68%),
+    radial-gradient(ellipse 56% 52% at 84% 84%, var(--backdrop-glow-c) 0%, transparent 72%),
+    linear-gradient(165deg, var(--bg-main) 0%, var(--bg-secondary) 52%, var(--bg-main) 100%);
+}
+
+/* Precision Telemetry Coordinate Grid */
+.spatial-grid {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.34;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 85% 80% at 50% 40%, #000 35%, transparent 100%);
+}
+
+/* Spatial Glass Surfaces */
+.glass-panel {
+  background: var(--panel-glass);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--glass-shadow);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.glass-panel:hover {
+  border-color: var(--border-hover);
+}
+
+.glass-panel-strong {
+  background: var(--panel-glass-strong);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--glass-shadow);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.glass-panel-strong:hover {
+  border-color: var(--border-hover);
+}
+
+.glass-panel-subtle {
+  background: var(--panel-glass-subtle);
+  backdrop-filter: blur(12px) saturate(130%);
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+  border: 1px solid var(--border-color);
+  transition: border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.glass-panel-subtle:hover {
+  border-color: var(--border-hover);
+}
+
+.glass-pill {
+  background: var(--panel-glass-strong);
+  backdrop-filter: blur(20px) saturate(155%);
+  -webkit-backdrop-filter: blur(20px) saturate(155%);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--pill-shadow);
+}
+
+/* Subtle Specular Top Edge */
+.glass-highlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-highlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    var(--specular-start) 0%,
+    var(--specular-mid) 36%,
+    transparent 65%
+  );
+}
+
+/* Technical HUD Corner Bracket Accents */
+.hud-corners {
+  position: relative;
+}
+.hud-corners::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--hud-line), transparent);
+}
+
+/* Cyan Scanner Beam Glow */
+.scanner-beam {
+  background: linear-gradient(
+    180deg,
+    rgba(85, 214, 232, 0) 0%,
+    rgba(var(--ch-cyan), 0.16) 44%,
+    rgba(var(--ch-cyan), 0.88) 50%,
+    rgba(var(--ch-blue), 0.2) 56%,
+    rgba(85, 214, 232, 0) 100%
+  );
+  box-shadow: 0 0 22px rgba(var(--ch-cyan), 0.42);
+}
+
+/* Text Helpers */
+.text-ink-primary {
+  color: var(--ink-primary);
+}
+.text-ink-secondary {
+  color: var(--ink-secondary);
+}
+.text-ink-muted {
+  color: var(--ink-muted);
+}
+
+/* Select Options */
+select option {
+  background-color: var(--select-bg);
+  color: var(--select-text);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
